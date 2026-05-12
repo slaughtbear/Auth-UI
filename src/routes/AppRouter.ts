@@ -13,4 +13,12 @@ export const router = createBrowserRouter([
       },
     ],
   },
+  {
+    path: "/auth",
+    Component: components.layouts.AuthLayout,
+    children: [
+      { path: "login", Component: pages.LoginPage },
+      { path: "register", Component: pages.RegisterPage }
+    ]
+  }
 ]);
