@@ -3,11 +3,11 @@ import { Link } from "react-router";
 
 export const Navbar = () => {
     return (
-        <header className="bg-neutral-950">
+        <header className="bg-neutral-950 border-b border-neutral-800">
             <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
                 <div className="flex h-20 items-center justify-between">
                     <div className="md:flex md:items-center md:gap-12">
-                        <Link className="block text-emerald-500" to="/">
+                        <Link className="block text-emerald-500 transition duration-300 ease-in-out hover:text-emerald-300" to="/">
                             <GiSandSnake size={40} />
                         </Link>
                     </div>
@@ -44,12 +44,12 @@ export const Navbar = () => {
 
                     <div className="flex items-center gap-4">
                         <div className="sm:flex sm:gap-4">
-                            <Link className="rounded-md bg-emerald-500 px-5 py-2.5 text-sm font-medium text-white shadow-sm" to="/auth/login">
+                            <Link className="rounded-md bg-emerald-500 px-5 py-2.5 text-sm font-medium text-white shadow-sm transition duration-300 ease-in-out hover:bg-emerald-700" to="/auth/login">
                                 Iniciar sesión
                             </Link>
 
                             <div className="hidden sm:flex">
-                                <Link className="rounded-md bg-neutral-700 px-5 py-2.5 text-sm font-medium text-white" to="/auth/register">
+                                <Link className="rounded-md bg-neutral-700 px-5 py-2.5 text-sm font-medium text-white transition duration-300 ease-in-out hover:bg-neutral-800" to="/auth/register">
                                     Registrarse
                                 </Link>
                             </div>
