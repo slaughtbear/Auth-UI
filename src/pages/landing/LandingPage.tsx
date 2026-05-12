@@ -1,7 +1,7 @@
+import { Banner } from "./components/Banner";
+
 export const LandingPage = () => {
     return (
-        <h1 className="text-2xl font-bold">
-            Bienvenidos
-        </h1>
+        <Banner />
     )
 }
