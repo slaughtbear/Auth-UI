@@ -20,5 +20,12 @@ export const router = createBrowserRouter([
       { path: "login", Component: pages.LoginPage },
       { path: "register", Component: pages.RegisterPage }
     ]
+  },
+  {
+    path: "/dashboard",
+    Component: components.layouts.DashboardLayout,
+    children: [
+      { index: true, Component: pages.DashboardPage }
+    ]
   }
 ]);
