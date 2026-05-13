@@ -15,7 +15,7 @@ export const Banner = () => {
                     </p>
 
                     <div className="mt-4 flex gap-4 sm:mt-6">
-                        <a className="inline-block rounded border border-emerald-600 bg-emerald-600 px-5 py-3 font-medium text-white shadow-xl/20 transition-colors hover:bg-emerald-700" href="#">
+                        <a className="inline-block rounded bg-emerald-500 px-5 py-3 font-medium text-white shadow-xl/20 transition-colors hover:bg-emerald-700" href="#">
                             Ingresar al panel
                         </a>
 
